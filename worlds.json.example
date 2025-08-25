@@ -1,0 +1,13 @@
+[
+  { "name": "Arvahall",    "url": "https://it1.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Brisgard",    "url": "https://it2.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Cirgard",     "url": "https://it3.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Dinegu",      "url": "https://it4.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "East-Nagach", "url": "https://it5.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Fel Dranghyr","url": "https://it6.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Greifental",  "url": "https://it7.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Houndsmoor",  "url": "https://it8.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Jaims",       "url": "https://it9.forgeofempires.com/game/index",  "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Korch",       "url": "https://it10.forgeofempires.com/game/index", "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" },
+  { "name": "Langendorn",  "url": "https://it11.forgeofempires.com/game/index", "username": "__PUT_USERNAME__", "password": "__PUT_PASSWORD__" }
+]

@@ -1,0 +1,36 @@
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual env ---
+.venv/
+env/
+venv/
+ENV/
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+
+# --- System / IDE ---
+*.log
+*.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Selenium / Local binaries ---
+chromedriver.exe
+ChromeForFoeBot.lnk
+launch_chrome_debug.bat
+
+# --- Local config ---
+config.py
+worlds.json
+
+# --- Build / Dist ---
+dist/
+build/
+*.spec
